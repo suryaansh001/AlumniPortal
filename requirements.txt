@@ -1,0 +1,7 @@
+celery
+sqlalchemy
+alembic
+fastapi
+starlette
+redis
+python-dotenv
